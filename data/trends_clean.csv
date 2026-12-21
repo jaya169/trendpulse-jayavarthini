@@ -1,0 +1,94 @@
+post_id,title,category,score,num_comments,author,collected_at
+50984048,Anthropic to block Claude from being used to pretrain new AI models,technology,326,59,pcvarmint,2026-12-21 11:44:45.367587
+50981562,Iskierka – programming language for synthetic data generation,technology,66,4,wojfilgames,2026-12-21 11:44:45.367618
+50984133,OpenAI halts AI experiment after agents begin pursuing own goals,technology,138,79,myth_drannon,2026-12-21 11:44:45.367623
+50975635,Cloudflare blocks users who try to avoid being fingerprinted,technology,714,358,ferfumarma,2026-12-21 11:44:45.367637
+50978800,Eating blueberries increases blood flow to brain regions linked to cognition,technology,244,79,giuliomagnifico,2026-12-21 11:44:45.367641
+50911125,Leo I and Univac I: The Race to Build the First Business Computer,technology,28,3,jwstarr,2026-12-21 11:44:45.367644
+50977830,The free-energy principle: a unified brain theory? (2010) [pdf],technology,96,54,wallflower,2026-12-21 11:44:45.367647
+50974454,TypeScript's new Content Mapper API is a big deal,technology,560,142,colinmcd,2026-12-21 11:44:45.367649
+50985192,Schumer says putting guardrails on AI will top Democrats' agenda in new Congress,technology,12,3,enjoyyourlife,2026-12-21 11:44:45.367651
+50940676,What if the genie helped us experience beauty in code?,technology,65,20,KentBeck,2026-12-21 11:44:45.367653
+50977135,Ask HN: Future of AI?,technology,170,369,Mahdiii,2026-12-21 11:44:45.367656
+50981622,The Chefs Won: Why AI Made Generalists the Winners in Engineering,technology,21,14,sumbry,2026-12-21 11:44:45.367659
+50967977,Brilliant computer chip Diné weaving,technology,188,21,todsacerdoti,2026-12-21 11:44:45.367662
+50974465,Can Archives Remain Open in the Age of AI?,technology,67,27,iamank,2026-12-21 11:44:45.367664
+50973175,AMD's Venice SoC: Navigating the Data Canals,technology,104,34,zdw,2026-12-21 11:44:45.367666
+50969462,"Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",technology,151,9,embedding-shape,2026-12-21 11:44:45.367668
+50983059,A $0.60 open Nvidia model beat every paid API at who spoke when,technology,24,0,ohy,2026-12-21 11:44:45.367671
+50929628,The reconstructed Simula 1986 standard is now available,technology,166,22,Rochus,2026-12-21 11:44:45.367673
+50982629,'Strict liability': The legal standard states are using to try to rein in AI,technology,26,1,1659447091,2026-12-21 11:44:45.367675
+50984205,OpenAI Halts Experimental AI After Agents Pursue Own Goals,technology,15,5,ianrahman,2026-12-21 11:44:45.367679
+50965110,What code looks like when you're blind,technology,504,73,mwcampbell,2026-12-21 11:44:45.367683
+50982781,FAA Officials Privately Push for A.I. To Take over Some Air Traffic Duties,technology,21,17,bookofjoe,2026-12-21 11:44:45.367685
+50955613,City Wikis could make the internet kinda fun again,technology,369,125,cookmeplox,2026-12-21 11:44:45.367688
+50952429,Lisperati 1000 DIY handheld computer (2021),technology,124,31,clircle,2026-12-21 11:44:45.367690
+50962809,"Wix refunded my com domain transfer, locked my account, and now claims ownership",technology,1178,389,0-day,2026-12-21 11:44:45.367692
+50984976,Multiple Bangladeshi banks suspend digital services to address cyberattack risks,worldnews,58,48,el_io,2026-12-21 11:44:47.368109
+50955002,Anna's Archive Torrent Swarm Triage,worldnews,1486,394,rendx,2026-12-21 11:44:47.368152
+50970919,SSHush – a policy-aware SSH agent,worldnews,96,23,bpierre,2026-12-21 11:44:47.368162
+50946561,My first hardware project in Shenzhen,worldnews,373,150,meixg,2026-12-21 11:44:47.368174
+50979566,S390x Virtualization on Ordinary Hardware,worldnews,5,0,rbanffy,2026-12-21 11:44:47.368179
+50918356,Ubiquiti Introduces UniFi Remote and Hardware KVM,worldnews,307,135,reimertz,2026-12-21 11:44:47.368199
+50912948,"Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",worldnews,1032,335,zdw,2026-12-21 11:44:47.368205
+50954298,An attack with explosive drones in Colombia on Tuesday left more than 50 injured,worldnews,96,139,ortusdux,2026-12-21 11:44:47.368209
+50916849,"North Korea behind 83% of global crypto theft in 2026, report says",worldnews,342,246,nephihaha,2026-12-21 11:44:47.368239
+50933620,Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?,worldnews,221,272,bibabaloo,2026-12-21 11:44:47.368262
+50966595,"The Copyright Office Belongs in a Library, Not in the President's Hands",worldnews,13,0,hn_acker,2026-12-21 11:44:47.368273
+50971947,Never-before-seen cyberweapon used in US water system attacks,worldnews,8,0,rbanffy,2026-12-21 11:44:47.368278
+50975990,'An act of war':Crypto mogul's plan for private Caribbean enclave causes outrage,worldnews,8,4,Geekette,2026-12-21 11:44:47.368284
+50967788,Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks,worldnews,90,9,taubek,2026-12-21 11:44:47.368297
+50923027,Fast Software Rendered 3D Graphics in an Interpreted Language,worldnews,59,12,matheusmoreira,2026-12-21 11:44:47.368301
+50954980,Swarmholler: Search Anna's Archive and other book and paper catalogs offline,worldnews,366,28,rendx,2026-12-21 11:44:47.368305
+50974475,Ask HN: Shoud softwares go headless now?,worldnews,10,10,bansalvip,2026-12-21 11:44:47.368311
+50934336,Ask HN: Do you notice any change in the quality of software around you?,worldnews,71,112,vld_chk,2026-12-21 11:44:47.368317
+50914441,AI attack tools are making margin calls on tech debt,worldnews,525,298,notfried,2026-12-21 11:44:47.368321
+50921788,Allstate has been attacked almost continuously by AI tools,worldnews,557,408,deroe,2026-12-21 11:44:47.368325
+50970628,Don't let Anthropic's fear drive us into a government-enforced AI oligopoly,worldnews,28,1,jacobgold,2026-12-21 11:44:47.368329
+50975286,A programmer is furious Omarchy Linux has packaged his GPL-licensed software,worldnews,13,22,martyfunkhouser,2026-12-21 11:44:47.368335
+50971440,Japan Is Arming for a War America Might Not Show Up For,worldnews,7,2,mooreds,2026-12-21 11:44:47.368346
+50937697,Rome: Rise and Fall – A new C64 strategy game,sports,202,68,ibobev,2026-12-21 11:44:49.369161
+50982097,AI Scandals Have Publishing in Its Sports Doping Era,sports,6,1,crescit_eundo,2026-12-21 11:44:49.369168
+50972852,Show HN: Color Matching Game – How accurately can you mix colors by eye?,sports,16,10,zhifenzhu,2026-12-21 11:44:49.369174
+50943885,"Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",sports,84,16,weidlingc,2026-12-21 11:44:49.369180
+50963595,Show HN: Voxel Car Game (WebGL),sports,18,21,nergal,2026-12-21 11:44:49.369192
+50979301,Rozz Games quits the game industry after someone used ChatGPT to clone his game,sports,83,91,vinyl7,2026-12-21 11:44:49.369196
+50945211,"0prompt – Automated red-teaming, prompt injection, for LLM endpoints",sports,15,2,aihackerz,2026-12-21 11:44:49.369202
+50968089,Bigboard.games – Turn phones into one game board,sports,16,1,andrewstetsenko,2026-12-21 11:44:49.369208
+50983657,"Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",sports,439,145,zanek,2026-12-21 11:44:49.369216
+50984054,Epic Games set to ban AI training on its products in ironic twist,sports,10,4,dagmx,2026-12-21 11:44:49.369220
+50948678,Show HN: Fredrin.com – The Multiplayer Software Factory,sports,50,40,jaequery,2026-12-21 11:44:49.369227
+50984921,Anthropic designed Rattle to prevent ML research,science,158,54,emrah,2026-12-21 11:44:51.369762
+50951409,What Cosmic Ray Damage Does to Cameras in Space,science,47,17,bookofjoe,2026-12-21 11:44:51.369778
+50976493,Pirsig's Metaphysics of Quality,science,12,3,axiologist,2026-12-21 11:44:51.369812
+50984235,EY study: 58% employees say checking the output of AI agents takes more effort,science,165,79,nreece,2026-12-21 11:44:51.369832
+50968353,Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code,science,1844,547,f6v,2026-12-21 11:44:51.369835
+50960304,Expanding our safeguards on AI research,science,812,823,surprisetalk,2026-12-21 11:44:51.369837
+50921804,AI undermines decades of research on effective problem solving,science,631,272,eigenBasis,2026-12-21 11:44:51.369841
+50970379,Cancel Claude and Keep AI Research Open,science,280,63,xains,2026-12-21 11:44:51.369845
+50961357,Anthropic Expands Blocks on LLM Research,science,25,3,nullbio,2026-12-21 11:44:51.369851
+50967763,"Leading Google AI researcher resigns, warning of 'AI Chernobyl'",science,24,4,saikatsg,2026-12-21 11:44:51.369861
+50939404,Show HN: Tiny Camera with Lidar and SLAM for drones and robots,entertainment,220,68,asadm,2026-12-21 11:44:53.370543
+50975131,Show HN: A web browser for going down rabbit holes,entertainment,452,195,johndamaia,2026-12-21 11:44:53.370556
+50952125,Show HN: Which way should your coffee lid hole point?,entertainment,63,45,msuvakov,2026-12-21 11:44:53.370566
+50950997,Show HN: Supergif – Rethinking GIF compression 38 years later,entertainment,172,44,jordanf,2026-12-21 11:44:53.370568
+50977377,Show HN: Open list of 51 direct cancellation links and refund dispute scripts,entertainment,146,14,JiachengMiao25,2026-12-21 11:44:53.370570
+50972864,"Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",entertainment,150,52,coderion,2026-12-21 11:44:53.370573
+50960211,Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook,entertainment,444,275,cwaffles,2026-12-21 11:44:53.370581
+50956530,Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B),entertainment,421,119,V3sr,2026-12-21 11:44:53.370583
+50973078,Generative Recommendation at Netflix with Semantic IDs,entertainment,14,0,mfrw,2026-12-21 11:44:53.370585
+50979748,Show HN: Sourcing All Marian McPartland Piano Jazz Episodes,entertainment,5,2,seedlessmike,2026-12-21 11:44:53.370587
+50976084,Show HN: Kanon – the Oberon for algorithmic composition of symbolic music,entertainment,6,0,Rochus,2026-12-21 11:44:53.370598
+50974467,German directors' doc on stolen film wins International Emmy,entertainment,31,2,Tomte,2026-12-21 11:44:53.370601
+50964416,Show HN: A live map of what your agents are doing,entertainment,28,8,bazzouka,2026-12-21 11:44:53.370605
+50970661,Show HN: Infinite Christmas Tree Zoom,entertainment,17,10,antoineMoPa,2026-12-21 11:44:53.370607
+50962553,Show HN: ML News – Hacker News for machine learning related content,entertainment,34,26,FailMore,2026-12-21 11:44:53.370613
+50970312,Show HN: Hyper-Palace 4D – Real-time 4D walkthrough in one HTML file,entertainment,5,0,Jeboldman,2026-12-21 11:44:53.370618
+50936289,Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM,entertainment,64,18,justanother,2026-12-21 11:44:53.370619
+50914988,Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound,entertainment,128,42,1sairajbalaji,2026-12-21 11:44:53.370625
+50953660,Show HN: Femto – Pico CSS rewritten as vanilla CSS,entertainment,23,5,xd1936,2026-12-21 11:44:53.370628
+50924255,Show HN: A relief map you can pour water on,entertainment,99,18,andyszy,2026-12-21 11:44:53.370640
+50956808,"Show HN: Linux Client for macOS High-Performance Screen Sharing, built in Rust",entertainment,8,0,jonesy827,2026-12-21 11:44:53.370644
+50939675,Show HN: Gta4-reversed – Clean-room C++20 runtime reimplementation of GTA IV,entertainment,18,8,master48,2026-12-21 11:44:53.370646
+50954111,Show HN: Formal Verification for TypeScript,entertainment,9,2,aidenyb,2026-12-21 11:44:53.370648
+50948957,"Show HN: WiseTom, a personal tutor that helps you learn and remember anything",entertainment,16,7,learningcadence,2026-12-21 11:44:53.370650
